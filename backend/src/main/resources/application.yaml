@@ -1,0 +1,6 @@
+spring:
+  service:
+    port: 8081
+
+  application:
+    name: backend

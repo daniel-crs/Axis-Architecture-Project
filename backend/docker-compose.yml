@@ -1,0 +1,11 @@
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: axis
+      POSTGRES_DB: axis-db
+    ports:
+      - "5436:5432"
+    volumes:
+      - ./.data:/var/lib/postgresql
